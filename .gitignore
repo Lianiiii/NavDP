@@ -25,3 +25,5 @@ __pycache__/
 *.tar
 # 子库无关文件
 .DS_Store
+checkpoints/
+*.ckpt
